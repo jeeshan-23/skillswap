@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Themes - SkillSwap</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-page">
+
+  <header class="dashboard-header">
+    <h1 class="logo">SkillSwap</h1>
+    <button class="logout-btn" onclick="history.back()">Back</button>
+  </header>
+
+  <section class="centered-card">
+    <div class="glass-card">
+      <h2>🎨 Customize Theme</h2>
+      <p>Select your preferred theme to personalize your dashboard:</p>
+
+      <form>
+        <label><input type="radio" name="theme" checked> Default Blue Theme</label><br>
+        <label><input type="radio" name="theme"> Dark Mode</label><br>
+        <label><input type="radio" name="theme"> Light Mode</label><br>
+        <label><input type="radio" name="theme"> Modern Gradient</label><br><br>
+
+        <button type="submit" class="auth-btn">🌈 Apply Theme</button>
+      </form>
+    </div>
+  </section>
+
+</body>
+</html>

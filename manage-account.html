@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Account - SkillSwap</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-page">
+
+  <header class="dashboard-header">
+    <h1 class="logo">SkillSwap</h1>
+    <button class="logout-btn" onclick="history.back()">Back</button>
+  </header>
+
+  <section class="centered-card">
+    <div class="glass-card">
+      <h2>👤 Manage Account</h2>
+      <form>
+        <label>Username</label>
+        <input type="text" placeholder="Your username">
+
+        <label>Email</label>
+        <input type="email" placeholder="Your registered email">
+
+        <label>Change Password</label>
+        <input type="password" placeholder="New password">
+
+        <label>Confirm Password</label>
+        <input type="password" placeholder="Re-enter password">
+
+        <label>Account Actions</label>
+        <select>
+          <option>-- Select Action --</option>
+          <option>Deactivate Account</option>
+          <option>Delete Account Permanently</option>
+        </select>
+
+        <button type="submit" class="auth-btn">🔄 Update Account</button>
+      </form>
+    </div>
+  </section>
+
+</body>
+</html>

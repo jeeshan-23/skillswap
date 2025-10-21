@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Session Confirmation - SkillSwap</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark-page">
+
+  <header class="dashboard-header">
+    <h1 class="logo">SkillSwap</h1>
+    <button class="logout-btn" onclick="window.location.href='dashboard.html'">Home</button>
+  </header>
+
+  <section class="centered-card" style="padding: 60px 0;">
+
+    <div class="glass-card" style="margin: 30px 0;">
+
+      <h2>✅ Session Booked Successfully!</h2>
+
+      <!-- ✅ Show Selected Person -->
+      <p class="info-text">You booked a session with: <b id="personName">Not Selected</b></p>
+
+      <!-- ✅ Show Time Slot -->
+      <p class="info-text">Your selected slot: <b id="sessionSlot">Not Selected</b></p>
+
+      <p>Here’s your meeting link:</p>
+
+      <a href="#" id="gmeetLink" class="auth-btn">🔗 Join via Google Meet</a>
+
+      <p class="info-text small">*You can also edit this later from your notifications page.</p>
+    </div>
+  </section>
+
+  <script>
+  const params = new URLSearchParams(window.location.search);
+  document.getElementById("sessionSlot").textContent = params.get("session") || params.get("custom_time") || "Not Selected";
+  document.getElementById("personName").textContent = params.get("person") || "Not Selected";
+  document.getElementById("gmeetLink").href = "https://meet.google.com/your-meet-id";
+</script>
+
+
+</body>
+</html>

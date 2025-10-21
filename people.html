@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Choose a Person - SkillSwap</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-page">
+
+  <header class="dashboard-header">
+    <h1 class="logo">SkillSwap</h1>
+    <button class="logout-btn" onclick="history.back()">Back</button>
+  </header>
+
+  <section class="centered-card">
+    <div class="glass-card">
+      <h2>👥 Choose a Person to Connect With</h2>
+      <p class="info-text">Select someone to start scheduling a session:</p>
+
+      <form action="schedule.html" method="GET">
+
+        <label><input type="radio" name="person" value="Alice"> 👩‍💻 <b>Alice</b> — Teaches: Web Design | Learns: Marketing</label><br>
+        <label><input type="radio" name="person" value="David"> 🎨 <b>David</b> — Teaches: Graphic Design | Learns: JavaScript</label><br>
+        <label><input type="radio" name="person" value="Rachel"> 🎵 <b>Rachel</b> — Teaches: Piano | Learns: Photography</label><br>
+        <label><input type="radio" name="person" value="Tom"> 💻 <b>Tom</b> — Teaches: Python | Learns: UI/UX Design</label><br>
+        <label><input type="radio" name="person" value="Emily"> 📚 <b>Emily</b> — Teaches: Content Writing | Learns: SEO Basics</label><br>
+
+        <button type="submit" class="auth-btn" style="margin-top: 15px;">✅ Continue to Slot Selection</button>
+      </form>
+      <form action="schedule.html" method="GET">
+  <label><input type="radio" name="person" value="Alice"> 👩‍💻 Alice — Teaches Web Design</label><br>
+  <label><input type="radio" name="person" value="David"> 🎨 David — Graphic Design</label><br>
+  <button type="submit" class="auth-btn">✅ Continue</button>
+</form>
+
+
+    </div>
+  </section>
+
+</body>
+</html>

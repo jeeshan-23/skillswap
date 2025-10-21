@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings - SkillSwap</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-page">
+
+  <header class="dashboard-header">
+    <h1 class="logo">SkillSwap</h1>
+    <button class="logout-btn" onclick="history.back()">Back</button>
+  </header>
+
+  <section class="centered-card">
+    <div class="glass-card">
+      <h2>⚙️ Account Settings</h2>
+      <form>
+        <label>Change Password</label>
+        <input type="password" placeholder="Enter new password">
+
+        <label>Confirm Password</label>
+        <input type="password" placeholder="Confirm new password">
+
+        <label>Notification Preferences</label>
+        <select>
+          <option>Email Notifications</option>
+          <option>SMS Notifications</option>
+          <option>Push Notifications</option>
+          <option>All of the above</option>
+        </select>
+
+        <button type="submit" class="auth-btn">💾 Save Settings</button>
+      </form>
+    </div>
+  </section>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Schedule Session - SkillSwap</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark-page">
+
+  <header class="dashboard-header">
+    <h1 class="logo">SkillSwap</h1>
+    <button class="logout-btn" onclick="history.back()">Back</button>
+  </header>
+
+  <section class="centered-card">
+    <div class="glass-card">
+      
+      <h2>📅 Schedule a Session with <span id="personName"></span></h2>
+
+      <p class="info-text">Select a convenient slot for your learning exchange:</p>
+
+      <!-- ✅ Form Starts -->
+      <form action="confirm.html" method="GET">
+
+        <!-- ✅ Hidden Input to Pass Person Name -->
+        <input type="hidden" name="person" id="personField">
+
+        <label><input type="radio" name="session" value="Morning (6 AM - 10 AM)"> ☀️ Morning (6 AM - 10 AM)</label><br>
+        <label><input type="radio" name="session" value="Afternoon (12 PM - 4 PM)"> 🌤️ Afternoon (12 PM - 4 PM)</label><br>
+        <label><input type="radio" name="session" value="Evening (6 PM - 9 PM)"> 🌆 Evening (6 PM - 9 PM)</label><br>
+        <label><input type="radio" name="session" value="Night (9 PM - 11 PM)"> 🌙 Night (9 PM - 11 PM)</label><br>
+        <label><input type="radio" name="session" value="Custom"> 🕰️ Custom Slot</label>
+        <input type="text" name="custom_time" placeholder="Enter your preferred time (e.g., 3 PM - 4 PM)" class="custom-input">
+
+        <button type="submit" class="auth-btn">✅ Confirm Slot</button>
+      </form>
+      <!-- ✅ Form Ends -->
+
+    </div>
+  </section>
+
+  <!-- ✅ Script to Capture Person Name from URL -->
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const person = params.get("person") || "Unknown";
+
+    document.getElementById("personName").textContent = person;
+    document.getElementById("personField").value = person;
+  </script>
+
+</body>
+</html>

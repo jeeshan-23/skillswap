@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard - SkillSwap</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard">
+
+  <!-- Sidebar -->
+  <aside class="sidebar" role="navigation">
+    <div class="profile-section">
+      <img src="n.webp" alt="Profile" class="profile-pic">
+      <p class="username"><b>User Name</b></p>
+    </div>
+    <ul class="menu">
+      <li><a href="profile.html">Profile</a></li>
+      <li><a href="notifications.html">Notifications</a></li>
+      <li><a href="settings.html">Settings</a></li>
+      <li><a href="themes.html">Themes</a></li>
+      <li><a href="manage-account.html">Manage Account</a></li>
+      <li><a href="people.html">People</a></li>
+      <li><a href="index.html">Logout</a></li>
+    </ul>
+  </aside>
+
+  <!-- Main Section -->
+  <div class="main-wrapper">
+    <!-- Header -->
+    <header class="dashboard-header">
+      <h1 class="logo">SkillSwap</h1>
+      <button class="logout-btn">Logout</button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+      <!-- Carousel -->
+      <div class="carousel">
+        <div class="slides">
+          <div class="slide active">
+            <div class="card">
+              <img src="syk.jpg" alt="Skill Sharing">
+              <p class="caption">Learn & Teach Anytime with Live Sessions</p>
+            </div>
+          </div>
+          <div class="slide">
+            <div class="card">
+              <img src="lns.jpeg" alt="Community">
+              <p class="caption">Grow Your Skills with Real People</p>
+            </div>
+          </div>
+          <div class="slide">
+            <div class="card">
+              <img src="cag.webp" alt="Worldwide Learning">
+              <p class="caption">Connect Locally & Globally</p>
+            </div>
+          </div>
+          <div class="slide">
+            <div class="card">
+              <img src="rar.png" alt="Credits">
+              <p class="caption">Earn Credits by Teaching & Redeem to Learn</p>
+            </div>
+          </div>
+        </div>
+        <button class="prev" onclick="prevSlide()">&#10094;</button>
+        <button class="next" onclick="nextSlide()">&#10095;</button>
+      </div>
+
+      <!-- About -->
+      <section class="about-section">
+        <h2>About SkillSwap</h2>
+        <p><b>SkillSwap</b> is a dynamic <b>community-based micro-learning exchange platform</b> designed to help individuals share, teach, and learn skills through an interactive peer-to-peer model.</p>
+        <ul>
+          <li><b>Skill Exchange Network:</b> Teach and learn using a Skill Credit system.</li>
+          <li><b>Micro-Learning Approach:</b> Short, focused sessions for quick learning.</li>
+          <li><b>Community-Driven:</b> Connect with mentors and learners worldwide.</li>
+          <li><b>Interactive Sessions:</b> Real-time collaboration and mentoring.</li>
+          <li><b>Skill Chain System:</b> Track your learning path transparently.</li>
+          <li><b>Rewarding Ecosystem:</b> Earn credits by teaching, redeem to learn.</li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    const slides = document.querySelectorAll('.slide');
+    let idx = 0;
+    function show(i) {
+      slides.forEach(s => s.classList.remove('active'));
+      slides[i].classList.add('active');
+    }
+    function nextSlide() { idx = (idx + 1) % slides.length; show(idx); }
+    function prevSlide() { idx = (idx - 1 + slides.length) % slides.length; show(idx); }
+    setInterval(nextSlide, 5000);
+  </script>
+</body>
+</html>
